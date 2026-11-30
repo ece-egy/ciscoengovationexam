@@ -202,7 +202,7 @@ position: relative;
     /* ضبط تموضع الموجات لتبدأ وتتركز في أعلى اليمين فقط كما في الصورة */
     background-repeat: repeat;
     background-position: top right;
-    background-size: 57% auto; /* التحكم في المساحة التي تغطيها الموجات */
+    background-size: 55% auto; /* التحكم في المساحة التي تغطيها الموجات */
 
 }
 /* طبقة الخطوط المائية الخلفية للهيدر بالكامل */
@@ -262,6 +262,7 @@ position: relative;
     display: block;
     padding-left: 45px; /* إزاحة التاريخ لليمين قليلاً ليظهر منسقاً تحت الاسم */
     opacity: 0.9;
+	 z-index: 2
 }
 
 /* الحاوية الخارجية للختم */
@@ -289,6 +290,7 @@ position: relative;
     box-shadow: 0 0 0 2px #0f766e; /* الإطار الخارجي الرفيع المكمل للختم */
     user-select: none;
     margin: 20px;
+	 z-index: 2
 }
 
 /* الحاوية الداخلية لضبط المسافات */
@@ -300,6 +302,7 @@ position: relative;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+	 z-index: 2
 }
 
 /* النص العلوي الصغير */
@@ -310,6 +313,7 @@ position: relative;
     letter-spacing: 2px;
     text-transform: uppercase;
     margin-bottom: 2px;
+	 z-index: 2
 }
 
 /* الكلمة الرئيسية للختم */
@@ -325,6 +329,7 @@ position: relative;
     border-top: 2px solid #0f766e;
     border-bottom: 2px solid #0f766e;
     width: 100%;
+	 z-index: 2
 }
 
 /* تاريخ الاعتماد أسفل الختم */
@@ -334,6 +339,7 @@ position: relative;
     color: #0f766e;
     letter-spacing: 1.5px;
     margin-top: 4px;
+	 z-index: 2
 }
 /* الحاوية المصغرة للوجو بالكامل */
 .engovation-logo-mini {
@@ -409,9 +415,9 @@ position: relative;
 
 /* تفعيل كتل الفوتر الجرافيكية المكتملة */
 .left-footer-badges { display: flex; align-items: center; gap: 20px; }
-.verified-badge-cisco { width: 90px; height: 90px; border-radius: 10px; background: linear-gradient(#28a745); padding: 10px; box-sizing: border-box; color: white; text-align: center; }
-.v-badge-top { font-size: 7px; font-weight: bold; opacity: 0.9; }
-.v-badge-mid { font-size: 12px; font-weight: bold; margin: 4px 0; }
+.verified-badge-cisco { width: 90px; height: 90px; border-radius: 10px;  z-index: 2; background: linear-gradient(#28a745); padding: 10px; box-sizing: border-box; color: white; text-align: center; }
+.v-badge-top { font-size: 7px; font-weight: bold; opacity: 0.9;  z-index: 2; }
+.v-badge-mid { font-size: 12px; font-weight: bold; margin: 4px 0;  z-index: 2; }
 .v-badge-bottom { font-size: 7px; background: rgba(255,255,255,0.2); padding: 1px 3px; border-radius: 2px; display: inline-block; margin-top: 14px; }
 .qr-code-wrapper { text-align: center; font-size: 9px; color: #555; }
 .qr-mock-box { width: 70px; height: 70px; border: 1px solid #ddd; background: repeating-conic-gradient(#000 0% 25%, #fff 0% 50%) 50% / 8px 8px; margin: 0 auto 4px auto; }
